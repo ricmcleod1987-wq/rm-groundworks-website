@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RM Groundworks and Landscaping | Fencing, Landscaping, Drainage & Concreting</title>
+  <meta name="description" content="RM Groundworks and Landscaping - Over 10 years of experience in fencing, landscaping, drainage and concreting. Request a free quote today." />
+
+  <style>
+    :root {
+      /* === COLOUR PALETTE (CUSTOMISE IF YOU LIKE) === */
+      --primary: #1f7a3a;        /* Main accent (buttons, highlights) */
+      --primary-dark: #145327;
+      --secondary: #f5f9f6;      /* Light background */
+      --accent: #f0b429;         /* Small accents */
+      --text-main: #1f2933;
+      --text-muted: #6b7280;
+      --bg-dark: #111827;
+      --border-soft: #e5e7eb;
+      --error: #b91c1c;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background-color: #f3f4f6;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* === LAYOUT WRAPPER === */
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* === HEADER & NAV === */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(17, 24, 39, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(75, 85, 99, 0.6);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--white);
+    }
+
+    /* === LOGO STYLES (CIRCULAR CROP + DARK/LIGHT VERSIONS) === */
+    .logo-circle {
+      border-radius: 999px;        /* circular crop */
+      overflow: hidden;            /* hides the square corners */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-circle--header {
+  width: 150px;   /* was 52px */
+  height: 150px;  /* was 52px */
+  background-color: #f9fafb;
+  border: 2px solid rgba(240, 180, 41, 0.7);
+  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.9);
+  padding: 5px;
+}
+
+
+    .logo-circle--footer {
+      width: 42px;
+      height: 42px;
+      background-color: #020617;   /* darker ring for footer */
+      border: 2px solid rgba(156, 163, 175, 0.6);
+      box-shadow: 0 0 0 2px rgba(15, 23, 42, 1);
+      padding: 3px;
+    }
+
+    .logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;         /* fits nicely inside the circle */
+    }
+
+    /* 
+      If you ever want a "light" version on white backgrounds,
+      you can wrap the logo with: class="logo-circle logo-circle--header"
+      and on dark backgrounds: class="logo-circle logo-circle--footer"
+      or tweak the colours above.
+    */
+
+    .brand-text-main {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .brand-text-sub {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.25rem;
+      color: #d1d5db;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-bottom: 0.1rem;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--accent);
+      transition: width 0.2s ease-out;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: var(--white);
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    }
+
+    /* === SOCIAL ICONS IN HEADER === */
+    .nav-socials {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-right: 0.3rem;
+    }
+
+    .nav-social-link {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      border: 1px solid rgba(156, 163, 175, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      background-color: rgba(15, 23, 42, 0.95);
+      color: #e5e7eb;
+      cursor: pointer;
+    }
+
+    .nav-social-link:hover {
+      border-color: var(--accent);
+      background-color: var(--primary);
+    }
+
+    .nav-right {
+      display: none; /* shown on wider screens */
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Mobile menu button */
+    .menu-toggle {
+      background: none;
+      border: 1px solid rgba(156, 163, 175, 0.75);
+      border-radius: 0.5rem;
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e5e7eb;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background-color: #e5e7eb;
+      position: relative;
+    }
+
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      border-radius: 999px;
+      background-color: #e5e7eb;
+    }
+
+    .menu-toggle span::before {
+      top: -5px;
+    }
+
+    .menu-toggle span::after {
+      top: 5px;
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 0.75rem;
+      padding: 0.75rem 0 1rem;
+      color: #f9fafb;
+      font-size: 0.95rem;
+    }
+
+    .mobile-menu a {
+      padding: 0.35rem 0;
+      border-bottom: 1px solid rgba(55, 65, 81, 0.6);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-socials {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .mobile-social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(75, 85, 99, 0.9);
+      font-size: 0.85rem;
+      background-color: rgba(17, 24, 39, 0.9);
+    }
+
+    /* === HERO SECTION === */
+    .hero {
+      background: radial-gradient(circle at top left, rgba(31, 122, 58, 0.2), transparent 55%),
+                  radial-gradient(circle at bottom right, rgba(15, 118, 110, 0.2), transparent 55%),
+                  linear-gradient(135deg, #0b1120 0%, #020617 60%, #111827 100%);
+      color: var(--white);
+      padding: 3rem 0 3.5rem;
+    }
+
+    .hero-inner {
+      display: grid;
+      gap: 2.5rem;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(52, 211, 153, 0.6);
+      background-color: rgba(15, 23, 42, 0.85);
+      font-size: 0.75rem;
+      color: #a7f3d0;
+      margin-bottom: 1rem;
+    }
+
+    .hero-pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background-color: #22c55e;
+    }
+
+    .hero-heading {
+      font-size: 1.9rem;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-heading span {
+      color: var(--accent);
+    }
+
+    .hero-subheading {
+      font-size: 0.98rem;
+      color: #d1d5db;
+      max-width: 36rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.4rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(75, 85, 99, 0.9);
+      background-color: rgba(15, 23, 42, 0.9);
+      font-size: 0.8rem;
+      color: #e5e7eb;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn-primary,
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.7rem 1.1rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: transform 0.1s ease-out, box-shadow 0.1s ease-out, background-color 0.15s ease-out, color 0.15s ease-out, border-color 0.15s ease-out;
+      text-align: center;
+      min-width: 150px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: var(--white);
+      box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 35px rgba(16, 185, 129, 0.35);
+    }
+
+    .btn-outline {
+      border-color: rgba(156, 163, 175, 0.7);
+      color: #e5e7eb;
+      background-color: rgba(15, 23, 42, 0.9);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background-color: rgba(17, 24, 39, 1);
+      transform: translateY(-1px);
+    }
+
+    .btn-icon-circle {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      border: 2px solid rgba(209, 250, 229, 0.9);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+    }
+
+    .hero-secondary {
+      font-size: 0.85rem;
+      color: #9ca3af;
+      margin-top: 0.9rem;
+    }
+
+    .hero-secondary strong {
+      color: #e5e7eb;
+    }
+
+    .hero-right {
+      background: radial-gradient(circle at top, rgba(52, 211, 153, 0.18), transparent 55%),
+                  radial-gradient(circle at bottom, rgba(251, 191, 36, 0.15), transparent 55%);
+      border-radius: 1.5rem;
+      border: 1px solid rgba(55, 65, 81, 0.7);
+      padding: 1.25rem 1.1rem;
+      display: grid;
+      gap: 1rem;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+    }
+
+    .hero-card-heading {
+      font-size: 0.95rem;
+      color: #f9fafb;
+      margin-bottom: 0.3rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .hero-card-heading span {
+      font-size: 1.2rem;
+    }
+
+    .hero-card-text {
+      font-size: 0.85rem;
+      color: #d1d5db;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.4rem 0.75rem;
+      margin-top: 0.35rem;
+    }
+
+    .hero-list li {
+      font-size: 0.8rem;
+      color: #e5e7eb;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .hero-list-bullet {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background-color: var(--accent);
+    }
+
+    .hero-highlight-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed rgba(75, 85, 99, 0.9);
+      margin-top: 0.5rem;
+    }
+
+    .hero-highlight-main {
+      font-size: 0.8rem;
+      color: #d1d5db;
+    }
+
+    .hero-highlight-tag {
+      font-size: 0.75rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid rgba(34, 197, 94, 0.6);
+      color: #bbf7d0;
+      background-color: rgba(22, 163, 74, 0.25);
+    }
+
+    /* === SECTION WRAPPERS === */
+    section {
+      padding: 3rem 0;
+    }
+
+    .section-header {
+      text-align: left;
+      margin-bottom: 1.75rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 34rem;
+    }
+
+    /* === ABOUT SECTION === */
+    #about {
+      background-color: var(--secondary);
+    }
+
+    .about-grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .about-main-text {
+      font-size: 0.98rem;
+      margin-bottom: 1rem;
+    }
+
+    .about-main-text p + p {
+      margin-top: 0.7rem;
+    }
+
+    .about-cards {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .about-card {
+      border-radius: 1rem;
+      border: 1px solid var(--border-soft);
+      background-color: var(--white);
+      padding: 0.9rem 1rem;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    .about-card-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+
+    .about-card-text {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .about-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .about-badge {
+      font-size: 0.78rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background-color: #ecfdf3;
+      color: #166534;
+      border: 1px solid #bbf7d0;
+    }
+
+    /* === SERVICES SECTION === */
+    #services {
+      background-color: #ffffff;
+    }
+
+    .services-grid {
+      display: grid;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    .service-card {
+      border-radius: 1rem;
+      border: 1px solid var(--border-soft);
+      padding: 1rem;
+      background: linear-gradient(135deg, #ffffff, #f9fafb);
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .service-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 0.75rem;
+      background-color: #ecfdf3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.25rem;
+      font-size: 1.1rem;
+    }
+
+    .service-title {
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .service-text {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.4rem;
+      font-size: 0.75rem;
+    }
+
+    .service-tag {
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid #e5e7eb;
+      background-color: #f9fafb;
+    }
+
+    /* === QUOTE SECTION === */
+    #quote {
+      background-color: var(--secondary);
+    }
+
+    .quote-grid {
+      display: grid;
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .quote-note {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .quote-trust {
+      font-size: 0.85rem;
+      color: var(--text-main);
+      padding: 0.75rem;
+      border-radius: 0.9rem;
+      border: 1px dashed rgba(22, 163, 74, 0.7);
+      background-color: #ecfdf3;
+      margin-bottom: 0.5rem;
+    }
+
+    form {
+      border-radius: 1rem;
+      border: 1px solid var(--border-soft);
+      background-color: var(--white);
+      padding: 1.1rem 1rem;
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.06);
+    }
+
+    .form-row {
+      display: grid;
+      gap: 0.75rem;
+      margin-bottom: 0.8rem;
+    }
+
+    label {
+      font-size: 0.86rem;
+      font-weight: 500;
+      margin-bottom: 0.15rem;
+      display: inline-block;
+    }
+
+    .required {
+      color: var(--error);
+      margin-left: 0.15rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      border-radius: 0.6rem;
+      border: 1px solid #d1d5db;
+      padding: 0.55rem 0.65rem;
+      font-size: 0.9rem;
+      transition: border-color 0.12s ease-out, box-shadow 0.12s ease-out;
+      font-family: inherit;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.15);
+      outline: none;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-help {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+      margin-top: 0.1rem;
+    }
+
+    .form-error {
+      font-size: 0.8rem;
+      color: var(--error);
+      margin-top: 0.1rem;
+      display: none;
+    }
+
+    .form-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-top: 0.2rem;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .form-success {
+      margin-top: 0.75rem;
+      font-size: 0.85rem;
+      color: #166534;
+      background-color: #ecfdf3;
+      border-radius: 0.6rem;
+      padding: 0.5rem 0.6rem;
+      display: none;
+    }
+
+    /* === CONTACT SECTION === */
+    #contact {
+      background-color: #ffffff;
+      padding-bottom: 3.5rem;
+    }
+
+    .contact-card {
+      border-radius: 1rem;
+      border: 1px solid var(--border-soft);
+      background-color: #f9fafb;
+      padding: 1rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.55rem 0.8rem;
+      border-radius: 999px;
+      background-color: var(--white);
+      border: 1px solid #e5e7eb;
+      font-size: 0.85rem;
+    }
+
+    .contact-icon-circle {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+    }
+
+    .contact-icon-circle.whatsapp {
+      background-color: #22c55e;
+      color: #f9fafb;
+    }
+
+    .contact-icon-circle.email {
+      background-color: #2563eb;
+      color: #eff6ff;
+    }
+
+    .contact-icon-circle.fb {
+      background-color: #2563eb;
+      color: #eff6ff;
+    }
+
+    .contact-label {
+      font-weight: 600;
+      margin-right: 0.25rem;
+    }
+
+    .contact-text {
+      color: var(--text-muted);
+    }
+
+    .contact-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* === FOOTER === */
+    footer {
+      background-color: var(--bg-dark);
+      color: #9ca3af;
+      padding: 1.2rem 0 1.3rem;
+      font-size: 0.8rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .footer-links a {
+      color: #e5e7eb;
+      font-size: 0.8rem;
+    }
+
+    .footer-brand-name {
+      color: #e5e7eb;
+      font-weight: 600;
+      margin-bottom: 0.1rem;
+    }
+
+    /* === RESPONSIVE BREAKPOINTS === */
+    @media (min-width: 640px) {
+      .hero-heading {
+        font-size: 2.2rem;
+      }
+
+      .hero-inner {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2.6fr);
+        align-items: center;
+      }
+
+      .hero {
+        padding: 3.25rem 0 3.75rem;
+      }
+
+      .about-grid {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2.5fr);
+      }
+
+      .about-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .quote-grid {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2.8fr);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .nav-right {
+        display: flex;
+      }
+
+      .menu-toggle,
+      .mobile-menu {
+        display: none !important;
+      }
+
+      .hero-heading {
+        font-size: 2.4rem;
+      }
+
+      .hero-subheading {
+        font-size: 1rem;
+      }
+
+      .section-header {
+        text-align: left;
+      }
+
+      .about-cards {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero {
+        padding: 3.5rem 0 4rem;
+      }
+
+      .hero-heading {
+        font-size: 2.6rem;
+      }
+
+      .hero-right {
+        padding: 1.4rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <div class="brand">
+          <!-- CIRCULAR CROPPED LOGO IN HEADER (LIGHT RING ON DARK BACKGROUND) -->
+          <div class="logo-circle logo-circle--header">
+            <img src="rm-logo.png" alt="RM Groundworks and Landscaping logo" class="logo-img" />
+          </div>
+          <div>
+            <div class="brand-text-main">RM Groundworks &amp; Landscaping</div>
+            <div class="brand-text-sub">Local, reliable &bull; 10+ years</div>
+          </div>
+        </div>
+
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#quote">Free Quote</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-right">
+          <!-- SOCIALS AT TOP OF PAGE -->
+          <div class="nav-socials">
+            <a class="nav-social-link" href="https://wa.me/447721980626" target="_blank" rel="noopener" title="WhatsApp">
+              💬
+            </a>
+            <a class="nav-social-link" href="https://www.facebook.com/profile.php?id=61578193747496" target="_blank" rel="noopener" title="Facebook">
+              f
+            </a>
+          </div>
+          <button class="nav-cta" type="button" onclick="scrollToSection('quote')">
+            Get a free quote
+          </button>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" id="menuToggle">
+          <span></span>
+        </button>
+      </nav>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <!-- SOCIALS IN MOBILE MENU -->
+        <div class="mobile-socials">
+          <a class="mobile-social-link" href="https://wa.me/447721980626" target="_blank" rel="noopener">💬 WhatsApp</a>
+          <a class="mobile-social-link" href="https://www.facebook.com/profile.php?id=61578193747496" target="_blank" rel="noopener">f Facebook</a>
+        </div>
+        <a href="#about" onclick="closeMobileMenu()">About</a>
+        <a href="#services" onclick="closeMobileMenu()">Services</a>
+        <a href="#quote" onclick="closeMobileMenu()">Free Quote</a>
+        <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+        <button class="nav-cta" type="button" onclick="closeMobileMenu(); scrollToSection('quote');">
+          Get a free quote
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-pill">
+          <span class="hero-pill-dot"></span>
+          Family-run groundworks &amp; landscaping in your area
+        </div>
+        <h1 class="hero-heading">
+          Quality <span>groundworks &amp; landscaping</span> done properly the first time.
+        </h1>
+        <p class="hero-subheading">
+          RM Groundworks and Landscaping brings over 10 years of hands-on experience in
+          fencing, landscaping, drainage and concreting. Friendly, reliable and tidy
+          from first visit to final sweep up.
+        </p>
+        <div class="hero-badges">
+          <div class="hero-badge">✅ Fully insured</div>
+          <div class="hero-badge">✅ Free, no-obligation quotes</div>
+          <div class="hero-badge">✅ Domestic &amp; small commercial</div>
+        </div>
+        <div class="hero-actions">
+          <button class="btn-primary" type="button" onclick="scrollToSection('quote')">
+            <span>Request a free quote</span>
+            <span class="btn-icon-circle">→</span>
+          </button>
+          <a class="btn-outline" href="https://wa.me/447721980626" target="_blank" rel="noopener">
+            <span class="btn-icon-circle">💬</span>
+            <span>Message on WhatsApp</span>
+          </a>
+        </div>
+        <p class="hero-secondary">
+          <strong>Not sure what you need?</strong> Tell us what you’d like to achieve and we’ll
+          talk you through the options in plain English.
+        </p>
+      </div>
+
+      <aside class="hero-right">
+        <div>
+          <div class="hero-card-heading">
+            <span>📋</span> What we can help with
+          </div>
+          <p class="hero-card-text">
+            From a single fence panel to full garden makeovers, we handle all aspects
+            of groundworks and landscaping:
+          </p>
+          <ul class="hero-list">
+            <li><span class="hero-list-bullet"></span> Fencing &amp; gates</li>
+            <li><span class="hero-list-bullet"></span> Patios &amp; paths</li>
+            <li><span class="hero-list-bullet"></span> Drainage solutions</li>
+            <li><span class="hero-list-bullet"></span> Concrete bases &amp; drives</li>
+            <li><span class="hero-list-bullet"></span> Turfing &amp; levelling</li>
+            <li><span class="hero-list-bullet"></span> Shed &amp; summerhouse bases</li>
+          </ul>
+        </div>
+        <div class="hero-highlight-bar">
+          <div class="hero-highlight-main">
+            “Turned up when they said they would, kept everything tidy and did a brilliant job.”
+          </div>
+          <div class="hero-highlight-tag">
+            Local, reliable service
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">About RM Groundworks &amp; Landscaping</div>
+        <h2 class="section-title">Experienced, friendly and easy to work with</h2>
+        <p class="section-subtitle">
+          We know inviting trades into your home or garden is a big decision.
+          Our aim is to make it straightforward and stress-free from the first message.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <div class="about-main-text">
+            <p>
+              With over a decade in groundworks, construction and landscaping, RM Groundworks and
+              Landscaping has worked on all sorts of projects – from fixing small drainage issues
+              to full garden transformations and concrete bases for garages and outbuildings.
+            </p>
+            <p>
+              We turn up when we say we will, keep you updated at every stage and treat your property
+              as if it were our own. No pushy sales talk, no confusing jargon – just honest advice,
+              clear pricing and work carried out to a high standard.
+            </p>
+            <p>
+              Whether you need a new fence, a safer and tidier garden, or solid groundwork for your
+              next project, we’ll take the time to understand what you want and recommend the best
+              way forward for your budget.
+            </p>
+          </div>
+
+          <div class="about-badge-row">
+            <span class="about-badge">10+ years hands-on experience</span>
+            <span class="about-badge">Fully insured &amp; safety conscious</span>
+            <span class="about-badge">Respectful of neighbours and access</span>
+          </div>
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card">
+            <div class="about-card-title">Clear, honest pricing</div>
+            <div class="about-card-text">
+              We’ll come out to see the job, talk through options and send a clear,
+              itemised quote so you know exactly what’s included. No hidden extras.
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-title">Tidy and respectful</div>
+            <div class="about-card-text">
+              We keep the site as clean and safe as possible while we work, and always tidy up
+              properly before we leave, so you can enjoy the result straight away.
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-title">Built to last</div>
+            <div class="about-card-text">
+              We only use suitable materials and proven methods so your fence, patio, drainage
+              or concrete base stands up to the British weather.
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-title">Local and approachable</div>
+            <div class="about-card-text">
+              You’ll deal directly with the person doing the work. If you have questions or
+              want to tweak something, we’re always happy to chat it through.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Services</div>
+        <h2 class="section-title">Groundworks &amp; landscaping services</h2>
+        <p class="section-subtitle">
+          Here’s what we’re asked to help with most often. If you don’t see exactly what you need,
+          just mention it in your quote request – if it’s groundwork or landscaping, we can usually help.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div>
+            <div class="service-icon">🛠️</div>
+            <h3 class="service-title">Fences &amp; Gates</h3>
+            <p class="service-text">
+              New timber fences, repairs to storm-damaged panels, posts replaced, and secure gates
+              fitted to suit your garden and access needs.
+            </p>
+          </div>
+          <div class="service-tags">
+            <span class="service-tag">Panel &amp; closeboard</span>
+            <span class="service-tag">Posts &amp; gravel boards</span>
+            <span class="service-tag">Garden &amp; driveway gates</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">🌿</div>
+            <h3 class="service-title">Landscaping</h3>
+            <p class="service-text">
+              From simple tidy-ups to full garden makeovers – patios, paths, turfing, levelling and
+              creating usable outdoor spaces your family can enjoy.
+            </p>
+          </div>
+          <div class="service-tags">
+            <span class="service-tag">Patios &amp; paths</span>
+            <span class="service-tag">Turfing &amp; levelling</span>
+            <span class="service-tag">Sleeper beds</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">💧</div>
+            <h3 class="service-title">Drainage</h3>
+            <p class="service-text">
+              Sorting out standing water, surface water issues and garden drainage so your
+              outdoor space stays usable all year round.
+            </p>
+          </div>
+          <div class="service-tags">
+            <span class="service-tag">French drains</span>
+            <span class="service-tag">Soakaways</span>
+            <span class="service-tag">Channel drains</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">🧱</div>
+            <h3 class="service-title">Concreting &amp; Bases</h3>
+            <p class="service-text">
+              Strong, level concrete bases for sheds, garages, hot tubs and more, plus small
+              driveways and paths prepared and poured properly.
+            </p>
+          </div>
+          <div class="service-tags">
+            <span class="service-tag">Shed &amp; garage bases</span>
+            <span class="service-tag">Drives &amp; paths</span>
+            <span class="service-tag">Steps &amp; ramps</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE REQUEST SECTION -->
+  <section id="quote">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Free Quote</div>
+        <h2 class="section-title">Tell us a bit about your project</h2>
+        <p class="section-subtitle">
+          Fill in this quick form and we’ll get back to you as soon as we can to arrange your free,
+          no-obligation quote.
+        </p>
+      </div>
+
+      <div class="quote-grid">
+        <div>
+          <p class="quote-note">
+            The more detail you can give us about the area and the work you’d like done,
+            the easier it is for us to give you accurate advice and pricing.
+          </p>
+          <div class="quote-trust">
+            We’ll only use your details to contact you about your quote – we don’t pass your
+            information on to anyone else.
+          </div>
+        </div>
+
+        <form id="quoteForm" novalidate>
+          <!-- 
+            CUSTOMISATION NOTE:
+            This form is set up to open your email client with all the details pre-filled.
+            If you later add a backend (PHP, Node, etc.), you can change the JavaScript
+            at the bottom to send the form to a server instead.
+          -->
+
+          <div class="form-row">
+            <div>
+              <label for="name">Name<span class="required">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required />
+              <div class="form-error" id="error-name">Please enter your name.</div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="phone">Phone number<span class="required">*</span></label>
+              <input type="text" id="phone" name="phone" autocomplete="tel" required />
+              <div class="form-help">We’ll usually call or WhatsApp you first.</div>
+              <div class="form-error" id="error-phone">Please enter your phone number.</div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="email">Email address (optional)</label>
+              <input type="email" id="email" name="email" autocomplete="email" />
+              <div class="form-help">Add an email if you’d prefer us to reply that way.</div>
+              <div class="form-error" id="error-email">Please enter a valid email address.</div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="area">Area / Postcode<span class="required">*</span></label>
+              <input type="text" id="area" name="area" required />
+              <div class="form-help">E.g. Redcar, TSxx, surrounding areas.</div>
+              <div class="form-error" id="error-area">Please tell us roughly where the job is.</div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="work">Work required<span class="required">*</span></label>
+              <textarea id="work" name="work" required placeholder="Tell us what you need – e.g. replace 10m fence, new patio, fix drainage at back of garden…"></textarea>
+              <div class="form-error" id="error-work">Please give a brief description of the work.</div>
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <button class="btn-primary" type="submit">
+              <span>Send quote request</span>
+              <span class="btn-icon-circle">✉️</span>
+            </button>
+            <div class="form-note">
+              Prefer to message directly? You can also
+              <a href="https://wa.me/447721980626" target="_blank" rel="noopener">WhatsApp us</a>
+              or email
+              <a href="mailto:rm.groundworksandcivils@gmail.com">rm.groundworksandcivils@gmail.com</a>.
+            </div>
+          </div>
+
+          <div class="form-success" id="formSuccess">
+            Thanks – your email client should now open with your quote request ready to send.
+            Please check the details and press “Send”.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Contact</div>
+        <h2 class="section-title">Ready to chat about your project?</h2>
+        <p class="section-subtitle">
+          You can use the quote form above, or get in touch using WhatsApp, email or Facebook.
+          We’ll get back to you as soon as we can.
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-row">
+          <a class="contact-item" href="https://wa.me/447721980626" target="_blank" rel="noopener">
+            <span class="contact-icon-circle whatsapp">🟢</span>
+            <span>
+              <span class="contact-label">WhatsApp:</span>
+              <span class="contact-text">07721 980 626</span>
+            </span>
+          </a>
+
+          <a class="contact-item" href="mailto:rm.groundworksandcivils@gmail.com">
+            <span class="contact-icon-circle email">✉️</span>
+            <span>
+              <span class="contact-label">Email:</span>
+              <span class="contact-text">rm.groundworksandcivils@gmail.com</span>
+            </span>
+          </a>
+
+          <a class="contact-item" href="https://www.facebook.com/profile.php?id=61578193747496" target="_blank" rel="noopener">
+            <span class="contact-icon-circle fb">f</span>
+            <span>
+              <span class="contact-label">Facebook:</span>
+              <span class="contact-text">@ RM Groundworks &amp; Landscaping</span>
+            </span>
+          </a>
+        </div>
+
+        <p class="contact-note">
+          When you get in touch, feel free to send photos or measurements – they’re really helpful
+          for us to understand the job quickly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <!-- CIRCULAR LOGO IN FOOTER (DARKER RING) -->
+        <div class="logo-circle logo-circle--footer">
+          <img src="rm-logo.png" alt="RM Groundworks and Landscaping logo" class="logo-img" />
+        </div>
+        <div>
+          <div class="footer-brand-name">RM Groundworks &amp; Landscaping</div>
+          <div>&copy; <span id="year"></span> RM Groundworks and Landscaping. All rights reserved.</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#hero" onclick="scrollToSection('hero')">Back to top</a>
+        <a href="https://www.facebook.com/profile.php?id=61578193747496" target="_blank" rel="noopener">Facebook page</a>
+        <a href="#quote" onclick="scrollToSection('quote')">Get a free quote</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // === SMOOTH SCROLLING TO SECTIONS ===
+    function scrollToSection(id) {
+      var el = document.getElementById(id);
+      if (el) {
+        window.scrollTo({
+          top: el.offsetTop - 80, // adjust for sticky header
+          behavior: "smooth"
+        });
+      }
+    }
+
+    // === MOBILE MENU TOGGLE ===
+    var menuToggle = document.getElementById("menuToggle");
+    var mobileMenu = document.getElementById("mobileMenu");
+
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener("click", function () {
+        var isOpen = mobileMenu.style.display === "flex";
+        mobileMenu.style.display = isOpen ? "none" : "flex";
+      });
+    }
+
+    function closeMobileMenu() {
+      if (mobileMenu) {
+        mobileMenu.style.display = "none";
+      }
+    }
+
+    // Make functions available to inline onclick
+    window.closeMobileMenu = closeMobileMenu;
+    window.scrollToSection = scrollToSection;
+
+    // === FOOTER YEAR ===
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // === QUOTE FORM HANDLING ===
+    (function () {
+      var form = document.getElementById("quoteForm");
+      if (!form) return;
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        // Get form values
+        var name = document.getElementById("name").value.trim();
+        var phone = document.getElementById("phone").value.trim();
+        var email = document.getElementById("email").value.trim();
+        var area = document.getElementById("area").value.trim();
+        var work = document.getElementById("work").value.trim();
+
+        // Error elements
+        var errorName = document.getElementById("error-name");
+        var errorPhone = document.getElementById("error-phone");
+        var errorEmail = document.getElementById("error-email");
+        var errorArea = document.getElementById("error-area");
+        var errorWork = document.getElementById("error-work");
+        var successMsg = document.getElementById("formSuccess");
+
+        // Reset errors
+        [errorName, errorPhone, errorEmail, errorArea, errorWork].forEach(function (el) {
+          if (el) el.style.display = "none";
+        });
+        if (successMsg) successMsg.style.display = "none";
+
+        var hasError = false;
+
+        // Basic required field validation
+        if (!name) {
+          errorName.style.display = "block";
+          hasError = true;
+        }
+
+        if (!phone) {
+          errorPhone.style.display = "block";
+          hasError = true;
+        }
+
+        if (!area) {
+          errorArea.style.display = "block";
+          hasError = true;
+        }
+
+        if (!work) {
+          errorWork.style.display = "block";
+          hasError = true;
+        }
+
+        // Very simple email validation if email is present
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          errorEmail.style.display = "block";
+          hasError = true;
+        }
+
+        if (hasError) {
+          return;
+        }
+
+        // Build email using mailto
+        var subject = "New quote request from " + name;
+        var bodyLines = [
+          "New quote request from the website:",
+          "",
+          "Name: " + name,
+          "Phone: " + phone,
+          email ? "Email: " + email : "",
+          "Area / Postcode: " + area,
+          "",
+          "Work required:",
+          work,
+          "",
+          "Sent from RM Groundworks and Landscaping website."
+        ].filter(Boolean);
+
+        var body = bodyLines.join("\n");
+        var mailtoLink =
+          "mailto:rm.groundworksandcivils@gmail.com?subject=" +
+          encodeURIComponent(subject) +
+          "&body=" +
+          encodeURIComponent(body);
+
+        // Open the user's email client
+        window.location.href = mailtoLink;
+
+        // Show on-screen confirmation
+        if (successMsg) {
+          successMsg.style.display = "block";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
